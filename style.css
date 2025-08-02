@@ -1,0 +1,427 @@
+.verge-auth-btns {
+  display: flex;
+  gap: 12px;
+  margin-left: 32px;
+}
+.verge-btn {
+  background: #232326;
+  color: #fff;
+  border: 2px solid #ff014f;
+  border-radius: 22px;
+  padding: 7px 22px;
+  font-weight: 700;
+  font-size: 1.01rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+.verge-btn-signin:hover {
+  background: #ff014f;
+  color: #fff;
+}
+.verge-btn-signup {
+  background: #ff014f;
+  color: #fff;
+  border: 2px solid #ff014f;
+}
+.verge-btn-signup:hover {
+  background: #fff;
+  color: #ff014f;
+}
+.verge-news-preview {
+  color: #e2e2e2;
+  font-size: 0.98rem;
+  padding: 0 20px 18px 20px;
+  margin-top: -8px;
+  margin-bottom: 2px;
+  line-height: 1.5;
+}
+.verge-news-card-alt {
+  background: linear-gradient(120deg, #232326 80%, #ff014f 120%);
+  border: 2px solid #ff014f44;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #18181b;
+  color: #fff;
+  min-height: 100vh;
+  font-size: 1.08rem;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+/* Verge-style header */
+.verge-header {
+  background: #18181b;
+  border-bottom: 4px solid #ff014f;
+  padding: 0;
+}
+.verge-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 0 10px 0;
+}
+.verge-logo-link {
+  display: block;
+}
+.verge-logo {
+  height: 100px;
+  max-width: 400px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 2px 8px #ff014fbb);
+}
+.verge-nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+.verge-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.08rem;
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: background 0.2s, color 0.2s;
+}
+.verge-nav a:hover {
+  background: hsl(342, 100%, 50%);
+  color: #fff;
+}
+.main-nav ul {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.08rem;
+  padding: 6px 18px;
+  border-radius: 20px;
+  transition: background 0.2s, color 0.2s;
+}
+.main-nav a:hover {
+  background: hsl(342, 100%, 50%);
+  color: #fff;
+}
+/* Verge-style hero */
+.verge-hero {
+  display: flex;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 32px auto 0 auto;
+}
+.verge-hero-main {
+  flex: 2;
+  background: #232326;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 32px #ff014f22, 0 2px 12px #000a;
+  transition: box-shadow 0.18s;
+}
+.verge-hero-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.verge-hero-main img {
+  width: 100%;
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  display: block;
+}
+.verge-hero-title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  padding: 24px 28px 28px 28px;
+  color: #fff;
+  background: #232326;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+.verge-hero-side {
+  flex: 1;
+  background: #232326;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px #ff014f22, 0 1.5px 8px #000a;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+}
+.verge-hero-side-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.verge-hero-side img {
+  width: 100%;
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  display: block;
+}
+.verge-hero-side-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 18px 20px 20px 20px;
+  color: #fff;
+  background: #232326;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+/* Verge-style content grid */
+.verge-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.verge-content {
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+}
+.verge-content-main {
+  flex: 3;
+}
+.verge-section-title {
+  font-size: 1.5rem;
+  color: #ff014f;
+  margin-bottom: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.verge-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+.verge-news-card {
+  background: #232326;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px #ff014f22, 0 1px 4px #000a;
+  transition: transform 0.16s, box-shadow 0.16s;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #fff;
+}
+.verge-news-card:hover {
+  transform: translateY(-3px) scale(1.015);
+  box-shadow: 0 6px 24px #ff014f33, 0 2px 8px #000a;
+}
+.verge-news-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+}
+.verge-news-title {
+  padding: 18px 20px 22px 20px;
+  font-size: 1.15rem;
+  color: #fff;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Verge-style Footer */
+.verge-footer {
+  background: #18181b;
+  border-top: 4px solid #ff014f;
+  margin-top: 48px;
+  padding: 0;
+  font-size: 1.01rem;
+}
+.verge-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 0 10px 0;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.verge-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.verge-footer-logo {
+  height: 200px;
+  width: auto;
+  filter: drop-shadow(0 2px 8px #ff014fbb);
+}
+.verge-footer-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ff014f;
+  letter-spacing: 1px;
+}
+.verge-footer-nav {
+  display: flex;
+  gap: 22px;
+}
+.verge-footer-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.01rem;
+  padding: 6px 14px;
+  border-radius: 16px;
+  transition: background 0.2s, color 0.2s;
+}
+.verge-footer-nav a:hover {
+  background: #ff014f;
+  color: #fff;
+}
+.verge-footer-social {
+  display: flex;
+  gap: 16px;
+}
+.verge-footer-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #232326;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  transition: background 0.2s;
+}
+.verge-footer-social-icon:hover {
+  background: #ff014f33;
+}
+.verge-footer-bottom {
+  text-align: center;
+  color: #e2e2e2;
+  font-size: 0.98rem;
+  padding: 12px 0 18px 0;
+  background: #18181b;
+  border-top: 1px solid #232326;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.main-footer {
+  background: none;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.verge-sidebar {
+  max-width: 260px;
+  height: fit-content;
+}
+.verge-sidebar-title {
+  font-size: 1.1rem;
+  color: #ff014f;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.verge-sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.verge-sidebar-list li {
+  margin-bottom: 10px;
+}
+.verge-sidebar-list a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.verge-sidebar-list a:hover {
+  color: #ff014f;
+}
+.main-footer {
+  margin-top: 60px;
+  padding: 24px 0 18px 0;
+  text-align: center;
+  background: #18181b;
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  border-top: 4px solid #ff014f;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.10);
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .verge-header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .verge-logo {
+    height: 60px;
+    max-width: 180px;
+  }
+  .verge-nav ul {
+    gap: 12px;
+  }
+  .verge-auth-btns {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+  .verge-hero {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .verge-content {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .verge-sidebar {
+    max-width: 100%;
+    min-width: 0;
+    width: 100%;
+    margin-top: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .verge-logo {
+    height: 36px;
+    max-width: 100px;
+  }
+  .verge-hero-title {
+    font-size: 1.1rem;
+    padding: 12px 10px 14px 10px;
+  }
+  .verge-hero-side-title {
+    font-size: 1rem;
+    padding: 10px 8px 12px 8px;
+  }
+  .verge-news-title {
+    font-size: 1rem;
+    padding: 10px 8px 12px 8px;
+  }
+  .verge-news-preview {
+    font-size: 0.92rem;
+    padding: 0 8px 10px 8px;
+  }
+  .verge-section-title {
+    font-size: 1.1rem;
+  }
+  .main-footer {
+    font-size: 0.95rem;
+  }
+}
